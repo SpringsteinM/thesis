@@ -51,6 +51,8 @@ in the field of art?]
 
 #researchquestion(number: "3")[How can we use alternative learning methods such as semi-supervised learning to further scale computer vision for art historical tasks without relying on more annotated training data?]
 
+
+
 // Machine vs. human performance in image tagging was directly compared in a controlled setting rather than via crowdsourcing, using 23 student participants who manually annotated 1,159 images.
 // Two experiments were conducted under different annotation protocols: one without formal guidelines (common-sense judgment, 18 participants), and one using the PASCAL VOC annotation guidelines (5 participants) — the study found that using formal guidelines did not significantly improve inter-coder agreement.
 // Inter-coder reliability (Krippendorff's α) was introduced as the key evaluation metric, applied both between human annotators and between humans and machine-generated tags, allowing a direct, comparable measure of agreement across both groups.
